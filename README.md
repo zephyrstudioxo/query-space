@@ -1,2 +1,5 @@
 # query-space
-Lightweight C# utilities and helpers (query-space)
+
+Lightweight `C#` utilities maintained by @zephyrstudioxo.
+
+- Focus: Backend glue for design teams.
